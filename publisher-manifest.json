@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "d45f488a9f05cda48cd74b68",
+  "owner": "kdnuyav",
+  "repo": "page-cc787ab863a6cda427526f3e",
+  "title": "八戒",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "cc787ab863a6cda427526f3e",
+      "a": "八戒",
+      "b": "稳定全球clash加速器",
+      "entity": "八戒",
+      "brand": "八戒",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "259ad8782d3a3719fbc3fe449c59a5b429bf2f24e83a2376c6236f1539d83892",
+      "content": {
+        "primary_entity": "八戒",
+        "keyword1": "八戒",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，八戒提供基础版、旗舰版与团队版三档订阅，月流量从 100GB 到 1000GB，可同时在线设备从 3 台到 20 台，年付分别仅需 ¥150、¥350 与 ¥850。旗舰版与团队版覆盖 IPLC 专线与高带宽节点，适配 Clash 客户端订阅配置，适合日常浏览、流媒体与远程办公等场景。",
+          "AI_HERO_SUBTITLE": "三档订阅灵活选择",
+          "AI_HERO_INTRO": "八戒面向需要稳定跨区连接的用户提供 Clash 订阅服务，套餐覆盖个人到团队规模。按设备数量与每月流量选择订阅，导入订阅地址即可在客户端中使用对应节点。",
+          "AI_VISUAL_TITLE": "八戒 Clash 订阅",
+          "AI_HIGHLIGHT_1": "三档套餐按需匹配",
+          "AI_HIGHLIGHT_2": "月付年付灵活切换",
+          "AI_HIGHLIGHT_3": "多设备同时在线",
+          "AI_FEATURES_TITLE": "套餐与设备适配",
+          "AI_FEATURES_INTRO": "结合设备数量与流量需求选择套餐，订阅周期可按月或按年调整。",
+          "AI_FEATURE_TITLE_1": "按设备选套餐",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台，覆盖个人与团队场景。",
+          "AI_FEATURE_TITLE_2": "按周期省费用",
+          "AI_FEATURE_TEXT_2": "年付价格低于按月累计，旗舰版 ¥350/年，团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_3": "按客户端配置",
+          "AI_FEATURE_TEXT_3": "在 Clash 客户端中导入订阅地址，即可使用套餐对应节点。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择 Clash 客户端，将订阅地址导入后同步节点配置。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版适合多设备与流媒体，团队版适合多人协作。",
+          "AI_GUIDE_TITLE": "订阅使用步骤",
+          "AI_GUIDE_INTRO": "从选择套餐到导入订阅，按设备实际情况完成配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "比较三档套餐的月流量与设备数量，确认匹配自身需求后订阅。",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TEXT_2": "确认操作系统与 Clash 客户端版本，选择对应的订阅导入方式。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "参考客户端文档导入订阅地址，更新节点后开始使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选好套餐开始使用",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，导入订阅即可连接。",
+          "AI_FAQ_ANSWER_1": "基础版适合 1 至 3 台设备、每月 100GB 以内的轻度使用；旗舰版适合 5 台设备以内、需要流媒体与游戏加速的用户；团队版面向 20 台设备、1000GB 流量的工作场景。",
+          "AI_FAQ_ANSWER_2": "同一时间在线的设备数量取决于所选套餐，基础版 3 台、旗舰版 5 台、团队版 20 台。若日常在手机与电脑之间切换，超出限制时会提示设备已满。",
+          "AI_FAQ_ANSWER_3": "在客户端中找到订阅或配置文件入口，粘贴购买后获得的订阅地址并更新，即可拉取节点列表。不同客户端的菜单名称略有差异，可对照对应文档操作。",
+          "AI_FAQ_ANSWER_4": "按年付比月付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。若只是短期使用，也可以先选月付体验，之后按需调整。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化，普通浏览与视频使用基础版或旗舰版的普通节点池即可。团队版提供 VIP 专属高带宽节点与企业定制路由。",
+          "AI_FAQ_QUESTION_1": "三档套餐分别适合什么使用场景？",
+          "AI_FAQ_QUESTION_2": "一台账号可以同时登录几台设备？",
+          "AI_FAQ_QUESTION_3": "订阅地址如何导入客户端？",
+          "AI_FAQ_QUESTION_4": "月付和年付应该怎么选？",
+          "AI_FAQ_QUESTION_5": "游戏加速和流媒体解锁用哪档套餐？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "qxxcr.cn",
+    "host": "qxxcr.cn"
+  },
+  "file_hashes": {
+    "index.html": "a2c986c5fe1cd8f9114d991a3bd4a34769a6e421e5789c030037d13c8abeb291",
+    "sitemap.xml": "0e0fb70a772f4cef7b7dfc77742ae8039bee7a58dd1700178548d29dc5dd0e76",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ce4a28ee263e4c12786b9dece0442210abfd268ba43165f9819fbf4c2dd03b9c",
+    "robots.txt": "700dc3367bf02f541bb86c2fd23be0cf51e487c7c2c75804e7916febe888db48",
+    "cbcb288a6b8aabc39a60f8e489009eee.txt": "d172b7bc487afc40411ad22a605b5f7d160f4ba35c07575b523887b81700c8ce"
+  },
+  "revision": "106d15735de26defeba84d6b0b91dcbe7e4dbfc499a6c9feddb026081fa8e4d4"
+}
